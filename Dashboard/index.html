@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interactive Data Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+<h1>Interactive Data Dashboard</h1>
+<button id="theme-toggle">🌓 Toggle Mode</button>
+</header>
+
+<div class="dashboard-grid">
+
+<section class="card">
+
+<h2>User Generator</h2>
+
+<div class="input-group">
+<button id="get-user-btn">Add Random User</button>
+<button id="clear-users-btn" style="background: var(--accent)">Clear</button>
+</div>
+
+<div id="user-loader" class="loader"></div>
+
+<div id="user-list" class="user-grid"></div>
+
+</section>
+
+<section class="card">
+
+<h2>Weather Search</h2>
+
+<div class="input-group">
+<input type="text" id="city-input" placeholder="Enter City (e.g. Tokyo)">
+<button id="get-weather-btn">Search</button>
+</div>
+
+<div id="weather-display" class="display-area"></div>
+
+</section>
+
+<section class="card">
+
+<h2>To-Do List</h2>
+
+<div class="input-group">
+<input type="text" id="todo-input" placeholder="Add a new task...">
+<button id="add-todo-btn">Add</button>
+</div>
+
+<div id="todo-list" class="list-container"></div>
+
+</section>
+
+<section class="card">
+
+<h2>Product Search</h2>
+
+<input type="text" id="search-bar" placeholder="Filter products...">
+
+<ul id="product-list" class="list-container">
+
+<li class="product-item">Laptop</li>
+<li class="product-item">Phone</li>
+<li class="product-item">Headphones</li>
+<li class="product-item">Keyboard</li>
+<li class="product-item">Mouse</li>
+<li class="product-item">Camera</li>
+<li class="product-item">Smartwatch</li>
+<li class="product-item">Tablet</li>
+<li class="product-item">Speaker</li>
+<li class="product-item">Monitor</li>
+
+</ul>
+
+</section>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
